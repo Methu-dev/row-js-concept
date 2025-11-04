@@ -1,0 +1,11 @@
+const ages = [];
+ages.push(44)
+console.log(ages)
+ages.push(45, 22, 34)
+console.log(ages)
+ages.pop(1)
+console.log(ages)
+ages.pop(2)
+console.log(ages)
+ages.push(3*3)
+console.log(ages)
